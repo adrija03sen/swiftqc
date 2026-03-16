@@ -135,14 +135,3 @@ Open [http://localhost:5173](http://localhost:5173) in your browser.
 
 ---
 
-## 👤 Author
-
-**Senad**
-- GitHub: [@your-username](https://github.com/your-username)
-- LinkedIn: [your-linkedin](https://linkedin.com/in/your-linkedin)
-
----
-
-## 📄 License
-
-MIT
